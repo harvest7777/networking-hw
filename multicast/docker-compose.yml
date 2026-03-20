@@ -1,0 +1,48 @@
+services:
+  # two receivers that join the multicast group and listen for messages
+  # cap_add NET_ADMIN is required to run tcpdump inside the container
+  receiver1:
+    build: .
+    cap_add:
+      - NET_ADMIN
+    networks:
+      - multicast_net
+
+  receiver2:
+    build: .
+    cap_add:
+      - NET_ADMIN
+    networks:
+      - multicast_net
+
+  # sender1 sends temp sensor data immediately after receivers are up
+  sender1:
+    image: python:3.11-slim
+    volumes:
+      - ./multicast_sender.py:/app/multicast_sender.py
+    working_dir: /app
+    command: python multicast_sender.py --sensor temp --value 23.5 --sender sender1
+    networks:
+      - multicast_net
+    depends_on:
+      - receiver1
+      - receiver2
+
+  # sender2 waits 2 seconds so sender1 finishes first, then sends humidity data
+  sender2:
+    image: python:3.11-slim
+    volumes:
+      - ./multicast_sender.py:/app/multicast_sender.py
+    working_dir: /app
+    command: sh -c "sleep 2 && python multicast_sender.py --sensor humidity --value 48.2 --sender sender2"
+    networks:
+      - multicast_net
+    depends_on:
+      - receiver1
+      - receiver2
+
+networks:
+  multicast_net:
+    driver: bridge
+    driver_opts:
+      com.docker.network.bridge.enable_ip_masquerade: "true"

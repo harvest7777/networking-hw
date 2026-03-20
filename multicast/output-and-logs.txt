@@ -1,0 +1,75 @@
+Attaching to receiver1-1, receiver2-1, sender1-1, sender2-1
+receiver1-1  | Joined multicast group 224.1.1.1:5007
+receiver2-1  | Joined multicast group 224.1.1.1:5007
+receiver2-1  | tcpdump: listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+receiver1-1  | tcpdump: listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+receiver1-1  | Received text from 172.24.0.5:46142: Hello from sender1
+
+receiver2-1  | Received text from 172.24.0.5:46142: Hello from sender1
+sender1-1    | Sent text: Hello from sender1
+
+
+
+
+receiver2-1  | Received json from 172.24.0.5:46142: {"sensor": "temp", "value": 23.5, "sender": "sender1", "ts": 1773978009.558845}
+receiver1-1  | Received json from 172.24.0.5:46142: {"sensor": "temp", "value": 23.5, "sender": "sender1", "ts": 1773978009.558845}
+sender1-1    | Sent JSON: {"sensor": "temp", "value": 23.5, "sender": "sender1", "ts": 1773978009.558845}
+sender1-1    | Sent binary: 32 bytes
+receiver1-1  | Received binary from 172.24.0.5:46142: [binary] 32 bytes, head=f2bf7761de4b621e
+receiver2-1  | Received binary from 172.24.0.5:46142: [binary] 32 bytes, head=f2bf7761de4b621e
+receiver1-1  | 03:40:09.558805 IP (tos 0x0, ttl 2, id 47592, offset 0, flags [DF], proto UDP (17), length 46)
+receiver2-1  | 03:40:09.558789 IP (tos 0x0, ttl 2, id 47592, offset 0, flags [DF], proto UDP (17), length 46)
+sender1-1 exited with code 0
+
+
+receiver1-1  |     multicast-sender1-1.multicast_multicast_net.46142 > 224.1.1.1.5007: UDP, length 18
+receiver2-1  |     multicast-sender1-1.multicast_multicast_net.46142 > 224.1.1.1.5007: UDP, length 18
+
+
+
+receiver1-1  | 03:40:09.558877 IP (tos 0x0, ttl 2, id 47593, offset 0, flags [DF], proto UDP (17), length 107)
+receiver2-1  | 03:40:09.558876 IP (tos 0x0, ttl 2, id 47593, offset 0, flags [DF], proto UDP (17), length 107)
+
+receiver1-1  |     multicast-sender1-1.multicast_multicast_net.46142 > 224.1.1.1.5007: UDP, length 79
+
+receiver2-1  |     multicast-sender1-1.multicast_multicast_net.46142 > 224.1.1.1.5007: UDP, length 79
+
+
+receiver2-1  | 03:40:09.558897 IP (tos 0x0, ttl 2, id 47594, offset 0, flags [DF], proto UDP (17), length 60)
+receiver1-1  | 03:40:09.558897 IP (tos 0x0, ttl 2, id 47594, offset 0, flags [DF], proto UDP (17), length 60)
+receiver2-1  |     multicast-sender1-1.multicast_multicast_net.46142 > 224.1.1.1.5007: UDP, length 32
+
+receiver1-1  |     multicast-sender1-1.multicast_multicast_net.46142 > 224.1.1.1.5007: UDP, length 32
+receiver2-1  | Received text from 172.24.0.4:60276: Hello from sender2
+receiver2-1  | Received json from 172.24.0.4:60276: {"sensor": "humidity", "value": 48.2, "sender": "sender2", "ts": 1773978011.5403686}
+receiver2-1  | Received binary from 172.24.0.4:60276: [binary] 32 bytes, head=0bffc00c3fff647a
+
+
+receiver1-1  | Received text from 172.24.0.4:60276: Hello from sender2
+sender2-1    | Sent text: Hello from sender2
+
+
+receiver1-1  | Received json from 172.24.0.4:60276: {"sensor": "humidity", "value": 48.2, "sender": "sender2", "ts": 1773978011.5403686}
+sender2-1    | Sent JSON: {"sensor": "humidity", "value": 48.2, "sender": "sender2", "ts": 1773978011.5403686}
+
+
+
+receiver1-1  | Received binary from 172.24.0.4:60276: [binary] 32 bytes, head=0bffc00c3fff647a
+sender2-1    | Sent binary: 32 bytes
+receiver2-1  | 03:40:11.540329 IP (tos 0x0, ttl 2, id 40865, offset 0, flags [DF], proto UDP (17), length 46)
+receiver1-1  | 03:40:11.540346 IP (tos 0x0, ttl 2, id 40865, offset 0, flags [DF], proto UDP (17), length 46)
+receiver1-1  |     multicast-sender2-1.multicast_multicast_net.60276 > 224.1.1.1.5007: UDP, length 18
+receiver1-1  | 03:40:11.540398 IP (tos 0x0, ttl 2, id 40866, offset 0, flags [DF], proto UDP (17), length 112)
+receiver1-1  |     multicast-sender2-1.multicast_multicast_net.60276 > 224.1.1.1.5007: UDP, length 84
+receiver1-1  | 03:40:11.540420 IP (tos 0x0, ttl 2, id 40867, offset 0, flags [DF], proto UDP (17), length 60)
+receiver1-1  |     multicast-sender2-1.multicast_multicast_net.60276 > 224.1.1.1.5007: UDP, length 32
+receiver2-1  |     multicast-sender2-1.multicast_multicast_net.60276 > 224.1.1.1.5007: UDP, length 18
+receiver2-1  | 03:40:11.540397 IP (tos 0x0, ttl 2, id 40866, offset 0, flags [DF], proto UDP (17), length 112)
+receiver2-1  |     multicast-sender2-1.multicast_multicast_net.60276 > 224.1.1.1.5007: UDP, length 84
+receiver2-1  | 03:40:11.540419 IP (tos 0x0, ttl 2, id 40867, offset 0, flags [DF], proto UDP (17), length 60)
+receiver2-1  |     multicast-sender2-1.multicast_multicast_net.60276 > 224.1.1.1.5007: UDP, length 32
+sender2-1 exited with code 0
+receiver2-1  | Leaving multicast group
+receiver1-1  | Leaving multicast group
+receiver2-1 exited with code 0
+receiver1-1 exited with code 0

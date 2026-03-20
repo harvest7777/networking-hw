@@ -1,0 +1,52 @@
+services:
+  # three servers built from the same image, each with a unique name via env var
+  # all share the alias "server" so docker dns round-robins between them (anycast simulation)
+  server1:
+    build: .
+    environment:
+      - SERVER_NAME=server1
+    cap_add:
+      - NET_ADMIN # needed for tcpdump inside the container
+    networks:
+      anycast_net:
+        aliases:
+          - server # client connects to "server", docker picks one of the three
+
+  server2:
+    build: .
+    environment:
+      - SERVER_NAME=server2
+    cap_add:
+      - NET_ADMIN
+    networks:
+      anycast_net:
+        aliases:
+          - server
+
+  server3:
+    build: .
+    environment:
+      - SERVER_NAME=server3
+    cap_add:
+      - NET_ADMIN
+    networks:
+      anycast_net:
+        aliases:
+          - server
+
+  # client stays alive doing nothing so we can exec into it and run client.py manually
+  client:
+    image: python:3.11-slim
+    volumes:
+      - ./client.py:/app/client.py
+    working_dir: /app
+    command: sleep infinity
+    networks:
+      - anycast_net
+    depends_on:
+      - server1
+      - server2
+      - server3
+
+networks:
+  anycast_net:

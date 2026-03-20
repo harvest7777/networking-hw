@@ -1,0 +1,30 @@
+Attaching to client-1, server1-1, server2-1, server3-1
+server3-1  | Server ready on port 5000
+server1-1  | Server ready on port 5000
+server2-1  | Server ready on port 5000
+server2-1  | Accepted connection from ('172.23.0.5', 53900)
+server2-1  | Sent: Hello from server2
+server1-1  | Accepted connection from ('172.23.0.5', 46990)
+server1-1  | Sent: Hello from server1
+server1-1  | Accepted connection from ('172.23.0.5', 52384)
+server1-1  | Sent: Hello from server1
+server2-1  | Accepted connection from ('172.23.0.5', 58424)
+server2-1  | Sent: Hello from server2
+server3-1  | Accepted connection from ('172.23.0.5', 37432)
+server3-1  | Sent: Hello from server3
+server1-1  | Accepted connection from ('172.23.0.5', 52392)
+server1-1  | Sent: Hello from server1
+server1-1  | Accepted connection from ('172.23.0.5', 51884)
+server1-1  | Sent: Hello from server1
+Gracefully Stopping... press Ctrl+C again to force
+ Container anycast-client-1  Stopping
+ Container anycast-client-1  Stopped
+ Container anycast-server1-1  Stopping
+ Container anycast-server2-1  Stopping
+ Container anycast-server3-1  Stopping
+client-1 exited with code 137
+ Container anycast-server2-1  Stopped
+server2-1 exited with code 137
+ Container anycast-server1-1  Stopped
+server1-1 exited with code 137
+ Container anycast-server3-1  Stopped

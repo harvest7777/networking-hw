@@ -1,0 +1,38 @@
+tcpdump: verbose output suppressed, use -v[v]... for full protocol decode
+listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+03:39:46.066285 IP anycast-client-1.anycast_anycast_net.46990 > e3bfa4666ccb.5000: Flags [S], seq 3597321380, win 64240, options [mss 1460,sackOK,TS val 2828364316 ecr 0,nop,wscale 7], length 0
+03:39:46.066297 IP e3bfa4666ccb.5000 > anycast-client-1.anycast_anycast_net.46990: Flags [S.], seq 1646720277, ack 3597321381, win 65160, options [mss 1460,sackOK,TS val 4269874555 ecr 2828364316,nop,wscale 7], length 0
+03:39:46.066309 IP anycast-client-1.anycast_anycast_net.46990 > e3bfa4666ccb.5000: Flags [.], ack 1, win 502, options [nop,nop,TS val 2828364316 ecr 4269874555], length 0
+03:39:46.066807 IP e3bfa4666ccb.5000 > anycast-client-1.anycast_anycast_net.46990: Flags [P.], seq 1:19, ack 1, win 510, options [nop,nop,TS val 4269874556 ecr 2828364316], length 18
+03:39:46.066839 IP anycast-client-1.anycast_anycast_net.46990 > e3bfa4666ccb.5000: Flags [.], ack 19, win 502, options [nop,nop,TS val 2828364317 ecr 4269874556], length 0
+03:39:46.066890 IP anycast-client-1.anycast_anycast_net.46990 > e3bfa4666ccb.5000: Flags [F.], seq 1, ack 19, win 502, options [nop,nop,TS val 2828364317 ecr 4269874556], length 0
+03:39:46.066897 IP e3bfa4666ccb.5000 > anycast-client-1.anycast_anycast_net.46990: Flags [F.], seq 19, ack 2, win 510, options [nop,nop,TS val 4269874556 ecr 2828364317], length 0
+03:39:46.066916 IP anycast-client-1.anycast_anycast_net.46990 > e3bfa4666ccb.5000: Flags [.], ack 20, win 502, options [nop,nop,TS val 2828364317 ecr 4269874556], length 0
+^[[A03:39:53.303781 IP anycast-client-1.anycast_anycast_net.52384 > e3bfa4666ccb.5000: Flags [S], seq 4212848, win 64240, options [mss 1460,sackOK,TS val 2828371554 ecr 0,nop,wscale 7], length 0
+03:39:53.303791 IP e3bfa4666ccb.5000 > anycast-client-1.anycast_anycast_net.52384: Flags [S.], seq 1766817952, ack 4212849, win 65160, options [mss 1460,sackOK,TS val 4269881793 ecr 2828371554,nop,wscale 7], length 0
+03:39:53.303803 IP anycast-client-1.anycast_anycast_net.52384 > e3bfa4666ccb.5000: Flags [.], ack 1, win 502, options [nop,nop,TS val 2828371554 ecr 4269881793], length 0
+03:39:53.303886 IP e3bfa4666ccb.5000 > anycast-client-1.anycast_anycast_net.52384: Flags [P.], seq 1:19, ack 1, win 510, options [nop,nop,TS val 4269881793 ecr 2828371554], length 18
+03:39:53.303900 IP anycast-client-1.anycast_anycast_net.52384 > e3bfa4666ccb.5000: Flags [.], ack 19, win 502, options [nop,nop,TS val 2828371554 ecr 4269881793], length 0
+03:39:53.303911 IP e3bfa4666ccb.5000 > anycast-client-1.anycast_anycast_net.52384: Flags [F.], seq 19, ack 1, win 510, options [nop,nop,TS val 4269881793 ecr 2828371554], length 0
+03:39:53.303944 IP anycast-client-1.anycast_anycast_net.52384 > e3bfa4666ccb.5000: Flags [F.], seq 1, ack 20, win 502, options [nop,nop,TS val 2828371554 ecr 4269881793], length 0
+03:39:53.303948 IP e3bfa4666ccb.5000 > anycast-client-1.anycast_anycast_net.52384: Flags [.], ack 2, win 510, options [nop,nop,TS val 4269881793 ecr 2828371554], length 0
+03:39:55.707683 IP anycast-client-1.anycast_anycast_net.52392 > e3bfa4666ccb.5000: Flags [S], seq 3957202710, win 64240, options [mss 1460,sackOK,TS val 2828373958 ecr 0,nop,wscale 7], length 0
+03:39:55.707693 IP e3bfa4666ccb.5000 > anycast-client-1.anycast_anycast_net.52392: Flags [S.], seq 2264104357, ack 3957202711, win 65160, options [mss 1460,sackOK,TS val 4269884197 ecr 2828373958,nop,wscale 7], length 0
+03:39:55.707704 IP anycast-client-1.anycast_anycast_net.52392 > e3bfa4666ccb.5000: Flags [.], ack 1, win 502, options [nop,nop,TS val 2828373958 ecr 4269884197], length 0
+03:39:55.707789 IP e3bfa4666ccb.5000 > anycast-client-1.anycast_anycast_net.52392: Flags [P.], seq 1:19, ack 1, win 510, options [nop,nop,TS val 4269884197 ecr 2828373958], length 18
+03:39:55.707805 IP anycast-client-1.anycast_anycast_net.52392 > e3bfa4666ccb.5000: Flags [.], ack 19, win 502, options [nop,nop,TS val 2828373958 ecr 4269884197], length 0
+03:39:55.707817 IP e3bfa4666ccb.5000 > anycast-client-1.anycast_anycast_net.52392: Flags [F.], seq 19, ack 1, win 510, options [nop,nop,TS val 4269884197 ecr 2828373958], length 0
+03:39:55.707853 IP anycast-client-1.anycast_anycast_net.52392 > e3bfa4666ccb.5000: Flags [F.], seq 1, ack 20, win 502, options [nop,nop,TS val 2828373958 ecr 4269884197], length 0
+03:39:55.707856 IP e3bfa4666ccb.5000 > anycast-client-1.anycast_anycast_net.52392: Flags [.], ack 2, win 510, options [nop,nop,TS val 4269884197 ecr 2828373958], length 0
+03:39:56.808923 IP anycast-client-1.anycast_anycast_net.51884 > e3bfa4666ccb.5000: Flags [S], seq 2217081255, win 64240, options [mss 1460,sackOK,TS val 2828375059 ecr 0,nop,wscale 7], length 0
+03:39:56.808932 IP e3bfa4666ccb.5000 > anycast-client-1.anycast_anycast_net.51884: Flags [S.], seq 1123407469, ack 2217081256, win 65160, options [mss 1460,sackOK,TS val 4269885298 ecr 2828375059,nop,wscale 7], length 0
+03:39:56.808942 IP anycast-client-1.anycast_anycast_net.51884 > e3bfa4666ccb.5000: Flags [.], ack 1, win 502, options [nop,nop,TS val 2828375059 ecr 4269885298], length 0
+03:39:56.809028 IP e3bfa4666ccb.5000 > anycast-client-1.anycast_anycast_net.51884: Flags [P.], seq 1:19, ack 1, win 510, options [nop,nop,TS val 4269885298 ecr 2828375059], length 18
+03:39:56.809042 IP anycast-client-1.anycast_anycast_net.51884 > e3bfa4666ccb.5000: Flags [.], ack 19, win 502, options [nop,nop,TS val 2828375059 ecr 4269885298], length 0
+03:39:56.809052 IP e3bfa4666ccb.5000 > anycast-client-1.anycast_anycast_net.51884: Flags [F.], seq 19, ack 1, win 510, options [nop,nop,TS val 4269885298 ecr 2828375059], length 0
+03:39:56.809076 IP anycast-client-1.anycast_anycast_net.51884 > e3bfa4666ccb.5000: Flags [F.], seq 1, ack 20, win 502, options [nop,nop,TS val 2828375059 ecr 4269885298], length 0
+03:39:56.809080 IP e3bfa4666ccb.5000 > anycast-client-1.anycast_anycast_net.51884: Flags [.], ack 2, win 510, options [nop,nop,TS val 4269885298 ecr 2828375059], length 0
+^C
+32 packets captured
+32 packets received by filter
+0 packets dropped by kernel
